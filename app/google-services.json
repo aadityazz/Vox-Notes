@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493576207872",
+    "project_id": "vox-notes-11764",
+    "storage_bucket": "vox-notes-11764.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493576207872:android:72c47aab950376f9d0e2e5",
+        "android_client_info": {
+          "package_name": "com.example.learnign"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6ob1IGylQoP628A_7q0rPgjoDUV6FAQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
